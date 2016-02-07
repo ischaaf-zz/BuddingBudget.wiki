@@ -8,4 +8,4 @@ The directory is structured like following:
 * **product_website** - _website for the project, intended for users_
 * **server** - _contains server code_
 
-The main part of the code can be found in _client/www_ and _server/_
+The main part of the code can be found in "_client/www_" and "_server/_"
