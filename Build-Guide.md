@@ -15,7 +15,7 @@ In addition make sure to install the support repositories by checking
 Once you have all the required frameworks:  
 1. Get source code:  
 `git clone https://github.com/ischaaf/BuddingBudget.git`  
-`cd PROJECT_DIRECTORY\client`  
+`cd PROJECT_DIRECTORY/client`  
 2. Ensure you have Cordova and PhoneGap installed, if not run:  
 `npm install -g phonegap`  
 `npm install -g cordova`  
