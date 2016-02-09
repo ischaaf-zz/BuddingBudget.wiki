@@ -1,0 +1,1 @@
+You can download a copy of the source code for the phone application at [our website](www.buddingbudget.com), or by cloning the [repository this wiki is attached to](https://github.com/ischaaf/BuddingBudget).
