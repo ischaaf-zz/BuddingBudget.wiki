@@ -1,18 +1,29 @@
 Currently, we only officially support building for Android platforms. It's very possible that you can build a version of the application for iOS, Windows Phone, or any other platform supported by Cordova, but we have not extensively tested anything aside from Android. As such, this guide focuses on the build process for Android.
 
 ## Prerequisites
-* Java Development Kit 1.7
-* Android SDK
-* NodeJS / Node Package Manager
-* Cordova
+* [Java Development Kit 1.7](http://www.oracle.com/technetwork/java/javase/downloads/index.html)
+* [Android SDK](http://developer.android.com/sdk/index.html)
+* [NodeJS / Node Package Manager](https://nodejs.org/en/download/)
+* Cordova _available through npm_
 
-Within the Android SDK Manager, make sure you have the Android SDK Build Tools for API 22 and API 24, as well as the Android Support Library.
+Within the Android SDK Manager, make sure you have the Android SDK Build Tools for API 22 and API 24, as well as the Android Support Library.  
+Follow [this](http://developer.android.com/sdk/installing/adding-packages.html) tutorial for installing the AndroidSDK.  
+In addition make sure to install the support repositories by checking  
+`Android Support Repository` from the extras section
 
 ##Build Setup
-From the root directory of the application's source code (the directory containing the 'www' folder), run the command "cordova platform add android".
+Once you have all the required frameworks and have obtained the source code  
+`cd PROJECT_DIRECTORY/client`  
+add the android platform with  
+`cordova platform add android`
 
 ##Building the Application
-From that same directory, call "cordova build android" to build the .apk file for the app. If you want to run it directly on an android device, enable USB Debugging on the device, connect it to the computer via USB, and run "cordova run --device" instead.
+To build the app run:  
+`cordova build android`  
+This will output the .apk file in:  
+`PROJECT_DIRECTORY/client/platforms/android/build/outputs/apk`  
+If you wish to run the build directly on a device, first enable USB Debugging on the device, connect it to the computer via USB, then run  
+`cordova run --device`
 
 ##Notes
 There is nothing special about our build process compared to what you would use for any application built with Cordova. As such, you can find more general, but potentially more detailed documentation [on their website](https://cordova.apache.org/docs/en/latest/guide/cli/index.html).
