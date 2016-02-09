@@ -4,7 +4,7 @@ Currently, we only officially support building for Android platforms. It's very 
 * [Java Development Kit 1.7](http://www.oracle.com/technetwork/java/javase/downloads/index.html)
 * [Android SDK](http://developer.android.com/sdk/index.html)
 * [NodeJS / Node Package Manager](https://nodejs.org/en/download/)
-* Cordova _available through npm_
+* Cordova (_available through npm_)
 
 Within the Android SDK Manager, make sure you have the Android SDK Build Tools for API 22 and API 24, as well as the Android Support Library.  
 Follow [this](http://developer.android.com/sdk/installing/adding-packages.html) tutorial for installing the AndroidSDK.  
