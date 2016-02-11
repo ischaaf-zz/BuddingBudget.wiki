@@ -9,7 +9,8 @@ Currently, we only officially support building for Android platforms. It's very 
 Within the Android SDK Manager, make sure you have the Android SDK Build Tools for API 22 and API 24, as well as the Android Support Library.  
 Follow [this](http://developer.android.com/sdk/installing/adding-packages.html) tutorial for installing the AndroidSDK.  
 In addition make sure to install the support repositories by checking  
-`Android Support Repository` from the extras section
+`Android Support Repository`  
+from the extras section
 
 ##Build Setup
 Once you have all the required frameworks:  
