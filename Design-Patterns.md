@@ -1,1 +1,5 @@
-Finally, update your developer documentation to describe how your software design utilizes two design patterns or principles discussed in class. Identify the pattern/principle and the code to which it applies. Use meaningful, not trivial, examples. For the purposes of grading, this description must be clearly marked and easy for the TAs to find. It is allowed to point to the source code (this makes sense for a pattern that is expressed entirely within a single file) or elsewhere, such as in the developer documentation or other overview materials (this may make sense for a pattern that spans files or appears in many places).
+Our StorageManager acts as a decorator for the DataManager class. We wanted DataManager to be a dumb cache, without much of an idea of what the data it's holding means, so it only has very basic and generic getter and setter functions. StorageManager has functions for adding / changing entries and updating specific fields, and calls the appropriate DataManager function.
+
+------------------
+
+INSERT SECOND HERE
