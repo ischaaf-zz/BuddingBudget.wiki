@@ -2,4 +2,4 @@ Our StorageManager acts as a decorator for the DataManager class. We wanted Data
 
 ------------------
 
-INSERT SECOND HERE
+Most of our app uses the observer pattern - heavily utilizing callbacks to communicate between modules. You can see this behavior primarily in UIView, DataManager, and NetworkManager. These modules all have a "registerListener" function that lets whatever modules have access to it to register for a number of different events. This allows us to connect our modules together without exposing too many of the internals of one module to another.
