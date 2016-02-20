@@ -8,6 +8,7 @@ The directory is structured like following:
           * **spec** - _tests_
           * **js** - _main logic in JavaScript_
 * **developer_website** - _website about the development of the project, intended for developers_
+          * Contains the updated SDS and SRS
 * **product_website** - _website for the project, intended for users_
 * **server** - _contains server code_
 
