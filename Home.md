@@ -5,3 +5,4 @@
 * [Testing Guide](Testing-Guide)
 * [Automated Daily Build Guide](Automated-Daily-Build-Guide)
 * [Release Guide](Release-Guide)
+* [Design Patterns](Design-Patterns)
