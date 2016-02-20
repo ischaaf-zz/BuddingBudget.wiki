@@ -1,5 +1,8 @@
 Currently, we only officially support building for Android platforms. It's very possible that you can build a version of the application for iOS, Windows Phone, or any other platform supported by Cordova, but we have not extensively tested anything aside from Android. As such, this guide focuses on the build process for Android.
 
+## IMPORTANT NOTE
+Make sure you completely uninstall the previous version from your device before installing the new version. Otherwise, persistent data from the previous version may affect the app in unexpected ways.
+
 ## Prerequisites
 * [Java Development Kit 1.7](http://www.oracle.com/technetwork/java/javase/downloads/index.html)
 * [Android SDK](http://developer.android.com/sdk/index.html)
