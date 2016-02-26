@@ -16,4 +16,5 @@ After downloading the source code, there are two ways of running the test suite 
 ##Test Coverage
 Running the tests using grunt will also generate test coverage statistics. The metric webpage can then be accessed at [repository_root]/client/bin/coverage/index.html.
 
+##Server Testing Note
 This documentation is all aimed at testing the code for the phone application portion of the Budding Budget codebase. Documentation for testing the server-side code will be added once the testing strategy for the server-side code has been established.
