@@ -1,6 +1,6 @@
 The algorithm basically tries to maximize your daily budget without ever going in debt.
 
-When tracking the amount spent and it is different from the proposed budget, there are three options to select from: **Disperse** the amount to the remaining days, Add or **take it from savings**, or **roll it over** to the next day.
+When tracking the amount spent and it is different from the proposed budget, there are two options to select from: **Disperse** the amount to the remaining days or **roll it over** to the next day.
 
 * Computationally to disperse the amount there is no special handling as there will be more or less money in the savings and the dispersing takes place by itself as the next days get calculated.
 
