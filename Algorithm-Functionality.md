@@ -4,8 +4,6 @@ When tracking the amount spent and it is different from the proposed budget, the
 
 * Computationally to disperse the amount there is no special handling as there will be more or less money in the savings and the dispersing takes place by itself as the next days get calculated.
 
-* To add or take it from savings is pretty straight forward and puts the tracked difference on the savings.
-
 * For the rollover we just use a variable to indicate how much gets rolled over from the last day, that then gets added on the budget the next day.
 
 
