@@ -8,3 +8,4 @@
 * [Release Guide](Release-Guide)
 * [Design Patterns](Design-Patterns)
 * [Algorithm Functionality](Algorithm-Functionality)
+* [Debug Mode](Debug-Mode)
